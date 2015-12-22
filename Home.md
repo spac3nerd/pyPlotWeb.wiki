@@ -7,6 +7,7 @@ There are a lot of broken/missing features that need to be implemented/patched. 
 ####High
 - [ ] Bring in JavaScript libraries through a grunt task.
 - [ ] Replace the table widget with another library. 
+- [ ] Allow project to be deployed without Eclipse + PyDev. 
 
 ####Medium
 - [ ] Fix issues with postfix solver.
