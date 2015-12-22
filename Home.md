@@ -2,7 +2,7 @@ Welcome to the pyPlotWeb wiki!
 
 ##TODO list
 
-There are a lot of broken/missing features that need to be implemented/patched. The tasks will be listed by priority. 
+There are a lot of broken/missing features that need to be fixed/implemented. The tasks will be listed by priority. 
 
 ####High
 - [ ] Bring in JavaScript libraries through a grunt task.
