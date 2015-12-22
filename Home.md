@@ -8,6 +8,7 @@ There are a lot of broken/missing features that need to be implemented/patched. 
 - [ ] Bring in JavaScript libraries through a grunt task.
 - [ ] Replace the table widget with another library. 
 - [ ] Allow project to be deployed without Eclipse + PyDev. 
+- [ ] Fix security holes in regards to session ID and SSL. 
 
 ####Medium
 - [ ] Fix issues with postfix solver.
